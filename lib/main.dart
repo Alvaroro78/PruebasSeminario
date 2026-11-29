@@ -17,7 +17,7 @@ class App extends StatelessWidget {
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      initialRoute: '/home',
+      initialRoute: '/profile',
       routes: {
         '/home': (context) => const HomeScreen(),
         '/profile': (context) => const ProfileScreen(),
