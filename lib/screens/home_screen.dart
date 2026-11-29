@@ -146,6 +146,39 @@ class HomeScreen extends StatelessWidget {
                 ),
               ),
               const SizedBox(height: 32),
+
+              // ---------- S0017 · Row ----------
+              const Row(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  Icon(Icons.star),
+                  SizedBox(width: 4),
+                  Text('4.8'),
+                  SizedBox(width: 8),
+                  Text('(120 reseñas)'),
+                ],
+              ),
+              const SizedBox(height: 24),
+
+              // Fila de chat: Row con un icono y una Column de dos textos
+              const Row(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  Icon(Icons.account_circle, size: 48),
+                  SizedBox(width: 12),
+                  Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        'Ana Torres',
+                        style: TextStyle(fontWeight: FontWeight.bold),
+                      ),
+                      Text('Nos vemos mañana en clase'),
+                    ],
+                  ),
+                ],
+              ),
+              const SizedBox(height: 32),
             ],
           ),
         ),
