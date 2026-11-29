@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:miapp1/components/primary_button.dart';
 import 'package:miapp1/components/secondary_button.dart';
+import 'package:miapp1/components/contact_card.dart';
 
 /// Profile of a person.
 class ProfileScreen extends StatelessWidget {
@@ -31,7 +32,7 @@ class ProfileScreen extends StatelessWidget {
         foregroundColor: Colors.white,
       ),
       body: SafeArea(
-        child: Padding(
+        child: SingleChildScrollView(
           padding: const EdgeInsets.all(16),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -89,9 +90,46 @@ class ProfileScreen extends StatelessWidget {
                 ],
               ),
 
-              // Spacer empuja el texto hasta abajo
-              const Spacer(),
+              const SizedBox(height: 24),
               const Text('Miembro desde 2024', textAlign: TextAlign.center),
+
+              const SizedBox(height: 24),
+              const SingleChildScrollView(
+                scrollDirection: Axis.horizontal,
+                child: Row(
+                  children: [
+                    ContactCard(
+                      imageUrl: 'https://picsum.photos/400',
+                      name: 'Mariana Valenzuela',
+                      username: '@marianav',
+                    ),
+                    SizedBox(width: 12),
+                    ContactCard(
+                      imageUrl: 'https://picsum.photos/401',
+                      name: 'Ana',
+                      username: '@ana',
+                    ),
+                    SizedBox(width: 12),
+                    ContactCard(
+                      imageUrl: 'https://picsum.photos/402',
+                      name: 'Javier Montes',
+                      username: '@javim',
+                    ),
+                    SizedBox(width: 12),
+                    ContactCard(
+                      imageUrl: 'https://picsum.photos/403',
+                      name: 'Laura Gómez',
+                      username: '@laurag',
+                    ),
+                    SizedBox(width: 12),
+                    ContactCard(
+                      imageUrl: 'https://picsum.photos/404',
+                      name: 'Pedro Ruiz',
+                      username: '@pedror',
+                    ),
+                  ],
+                ),
+              ),
             ],
           ),
         ),
