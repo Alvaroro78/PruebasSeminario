@@ -19,9 +19,17 @@ class StatsRow extends StatelessWidget {
     return Row(
       mainAxisAlignment: MainAxisAlignment.spaceEvenly,
       children: [
-        StatCard(number: posts, label: 'Publicaciones'),
-        StatCard(number: followers, label: 'Seguidores'),
-        StatCard(number: following, label: 'Seguidos'),
+        Expanded(
+          child: StatCard(number: posts, label: 'Publicaciones'),
+        ),
+        SizedBox(width: 16),
+        Expanded(
+          child: StatCard(number: followers, label: 'Seguidores'),
+        ),
+        SizedBox(width: 16),
+        Expanded(
+          child: StatCard(number: following, label: 'Seguidos'),
+        ),
       ],
     );
   }
