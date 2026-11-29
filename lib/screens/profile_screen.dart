@@ -1,6 +1,8 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:miapp1/components/profile_info.dart';
 import 'package:miapp1/components/stats_row.dart';
+import 'package:miapp1/components/primary_button.dart';
+import 'package:miapp1/components/secondary_button.dart';
 
 /// Profile of a person.
 class ProfileScreen extends StatelessWidget {
@@ -40,6 +42,12 @@ class ProfileScreen extends StatelessWidget {
               ),
               SizedBox(height: 24),
               StatsRow(posts: '248', followers: '12.4K', following: '180'),
+
+              SizedBox(height: 24),
+              // ---------- Bloque 2 · Botones ----------
+              PrimaryButton(label: 'Seguir', icon: Icons.person_add),
+              SizedBox(height: 12),
+              SecondaryButton(label: 'Enviar mensaje', icon: Icons.chat),
             ],
           ),
         ),
