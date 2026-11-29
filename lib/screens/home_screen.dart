@@ -1,4 +1,4 @@
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 
 /// First screen of the app.
 class HomeScreen extends StatelessWidget {
@@ -121,6 +121,31 @@ class HomeScreen extends StatelessWidget {
                   ],
                 ),
               ),
+              // ---------- S0016 · Column ----------
+              // crossAxisAlignment.start: todo pegado a la izquierda
+              const Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    'Ana Torres',
+                    style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
+                  ),
+                  SizedBox(height: 8),
+                  Text('Estudiante'),
+                  Text('Cali, Colombia'),
+                ],
+              ),
+              const SizedBox(height: 24),
+
+              // mainAxisAlignment necesita un alto fijo para notarse
+              const SizedBox(
+                height: 200,
+                child: Column(
+                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                  children: [Text('Arriba'), Text('En medio'), Text('Abajo')],
+                ),
+              ),
+              const SizedBox(height: 32),
             ],
           ),
         ),
