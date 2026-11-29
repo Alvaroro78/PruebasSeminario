@@ -19,13 +19,7 @@ class ProfileScreen extends StatelessWidget {
           ),
         ],
       ),
-      body: const Center(child: Text('Contenido')),
-      floatingActionButton: FloatingActionButton(
-        onPressed: () {
-          print('Nuevo');
-        },
-        child: const Icon(Icons.add),
-      ),
+      body: const SafeArea(child: const Center(child: Text('Contenido'))),
     );
   }
 }
