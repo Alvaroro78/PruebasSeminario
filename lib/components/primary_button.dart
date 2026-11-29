@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+/// Main action button, with an icon and a label.
 class PrimaryButton extends StatelessWidget {
   final String label;
   final IconData icon;

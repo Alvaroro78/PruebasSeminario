@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:miapp1/components/stat_card.dart';
 
+/// Row with the posts, followers and following counts.
 class StatsRow extends StatelessWidget {
   final String posts;
   final String followers;

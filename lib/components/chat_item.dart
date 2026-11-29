@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+/// Chat row: photo, name, time, last message and read icon.
 class ChatItem extends StatelessWidget {
   final String imageUrl;
   final String name;

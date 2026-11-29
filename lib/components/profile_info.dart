@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+/// Profile header: photo, name, username, role, bio, email and city.
 class ProfileInfo extends StatelessWidget {
   final String imageUrl;
   final String name;

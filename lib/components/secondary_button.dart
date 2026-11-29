@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+/// Secondary action button, outlined, with an icon and a label.
 class SecondaryButton extends StatelessWidget {
   final String label;
   final IconData icon;

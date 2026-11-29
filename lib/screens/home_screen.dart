@@ -199,21 +199,15 @@ class HomeScreen extends StatelessWidget {
               const SizedBox(height: 32),
 
               // Primary Button
-              const PrimaryButton(label: 'Iniciar sesion', icon: Icons.login),
+              const PrimaryButton(label: 'aaa', icon: Icons.login),
               const SizedBox(height: 4),
-              const PrimaryButton(label: 'mister es marica', icon: Icons.flag),
+              const PrimaryButton(label: 'aaa', icon: Icons.flag),
               const SizedBox(height: 32),
 
               //Secondary Button
-              const SecondaryButton(
-                label: 'Crear cuenta',
-                icon: Icons.person_add,
-              ),
+              const SecondaryButton(label: 'aaa', icon: Icons.person_add),
               const SizedBox(height: 4),
-              const SecondaryButton(
-                label: 'mister es marica',
-                icon: Icons.flag,
-              ),
+              const SecondaryButton(label: 'aaa', icon: Icons.flag),
               const SizedBox(height: 32),
 
               //Stats Row
@@ -223,20 +217,20 @@ class HomeScreen extends StatelessWidget {
               //Chat Item
               const ChatItem(
                 imageUrl: 'https://picsum.photos/400',
-                name: 'Mister',
-                time: '3:30',
-                message: 'Te voy a violar',
+                name: 'aaa',
+                time: 'aaa',
+                message: 'aaa',
               ),
               const SizedBox(height: 32),
 
               //Profile Info
               const ProfileInfo(
                 imageUrl: 'https://picsum.photos/400',
-                name: 'Mister',
-                username: 'El violador',
-                role: 'Violador',
-                bio: 'Te violo',
-                email: 'violador@violador.com',
+                name: 'aaa',
+                username: 'aaa',
+                role: 'aaaa',
+                bio: 'aaaa',
+                email: 'aaa',
                 location: 'tu cama',
               ),
               const SizedBox(height: 32),
@@ -244,8 +238,8 @@ class HomeScreen extends StatelessWidget {
               //Contact Card
               const ContactCard(
                 imageUrl: 'https://picsum.photos/400',
-                name: 'Mister',
-                username: 'El violador',
+                name: 'aaa',
+                username: 'aaa',
               ),
             ],
           ),
