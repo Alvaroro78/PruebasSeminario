@@ -10,6 +10,7 @@ class ProfileScreen extends StatelessWidget {
       backgroundColor: Colors.grey.shade100,
       appBar: AppBar(
         title: const Text('Perfil'),
+        centerTitle: true,
         actions: [
           IconButton(
             onPressed: () {
@@ -17,9 +18,17 @@ class ProfileScreen extends StatelessWidget {
             },
             icon: const Icon(Icons.settings),
           ),
+          IconButton(
+            onPressed: () {
+              print('Más');
+            },
+            icon: const Icon(Icons.more_vert),
+          ),
         ],
+        backgroundColor: Colors.deepPurple,
+        foregroundColor: Colors.white,
       ),
-      body: const SafeArea(child: const Center(child: Text('Contenido'))),
+      body: const SafeArea(child: Center(child: Text('Contenido'))),
     );
   }
 }
