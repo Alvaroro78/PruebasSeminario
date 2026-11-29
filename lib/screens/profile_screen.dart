@@ -1,11 +1,10 @@
 import 'package:material_ui/material_ui.dart';
-import 'package:miapp1/components/profile_info.dart';
-import 'package:miapp1/components/stats_row.dart';
 import 'package:miapp1/components/primary_button.dart';
 import 'package:miapp1/components/secondary_button.dart';
 import 'package:miapp1/components/section_header.dart';
 import 'package:miapp1/components/contact_card.dart';
 import 'package:miapp1/components/chat_item.dart';
+import 'package:miapp1/components/profile_summary_section.dart';
 
 /// Profile of a person.
 class ProfileScreen extends StatelessWidget {
@@ -34,19 +33,7 @@ class ProfileScreen extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               // ---------- Bloque 1 · Perfil ----------
-              ProfileInfo(
-                imageUrl: 'https://picsum.photos/400',
-                name: 'Mariana Valenzuela',
-                username: '@marianav',
-                role: 'Diseñadora de Producto',
-                bio: 'Creando experiencias digitales enfocadas en el usuario. Amante del café y del minimalismo.',
-                email: 'm.val@estudio.com',
-                location: 'Madrid, ES',
-              ),
-              SizedBox(height: 24),
-              StatsRow(posts: '248', followers: '12.4K', following: '180'),
-
-              SizedBox(height: 24),
+              ProfileSummarySection(),
               // ---------- Bloque 2 · Botones ----------
               PrimaryButton(label: 'Seguir', icon: Icons.person_add),
               SizedBox(height: 12),
