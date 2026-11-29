@@ -4,7 +4,7 @@ import 'package:miapp1/components/stats_row.dart';
 
 /// Who the person is and their three numbers
 class ProfileSummarySection extends StatelessWidget {
-  const new({super.key});
+  const ProfileSummarySection({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -21,7 +21,6 @@ class ProfileSummarySection extends StatelessWidget {
         ),
         SizedBox(height: 24),
         StatsRow(posts: '248', followers: '12.4K', following: '180'),
-        SizedBox(height: 24),
       ],
     );
   }
