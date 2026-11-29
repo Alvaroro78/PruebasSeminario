@@ -8,14 +8,13 @@ class HomeScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: const Text('Inicio')),
-      body: const Center(
-        child: Text(
-          'Hola, Icesi',
-          style: TextStyle(
-            fontSize: 32,
-            fontWeight: FontWeight.bold,
-            color: Colors.indigo,
-          ),
+      body: Center(
+        // sin const
+        child: Image.network(
+          'https://picsum.photos/400',
+          width: 160,
+          height: 160,
+          fit: BoxFit.cover,
         ),
       ),
     );
