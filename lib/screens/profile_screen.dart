@@ -1,4 +1,6 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:miapp1/components/primary_button.dart';
+import 'package:miapp1/components/secondary_button.dart';
 
 /// Profile of a person.
 class ProfileScreen extends StatelessWidget {
@@ -68,6 +70,28 @@ class ProfileScreen extends StatelessWidget {
                   fit: BoxFit.cover,
                 ),
               ),
+              const SizedBox(height: 16),
+
+              // Dos botones del mismo ancho
+              const Row(
+                children: [
+                  Expanded(
+                    flex: 2,
+                    child: PrimaryButton(
+                      label: 'Seguir',
+                      icon: Icons.person_add,
+                    ),
+                  ),
+                  SizedBox(width: 12),
+                  Expanded(
+                    child: SecondaryButton(label: 'Mensaje', icon: Icons.chat),
+                  ),
+                ],
+              ),
+
+              // Spacer empuja el texto hasta abajo
+              const Spacer(),
+              const Text('Miembro desde 2024', textAlign: TextAlign.center),
             ],
           ),
         ),
