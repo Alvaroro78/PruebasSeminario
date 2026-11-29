@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:miapp1/components/stat_card.dart';
 
 /// First screen of the app.
 class HomeScreen extends StatelessWidget {
@@ -176,6 +177,17 @@ class HomeScreen extends StatelessWidget {
                       Text('Nos vemos mañana en clase'),
                     ],
                   ),
+                ],
+              ),
+              const SizedBox(height: 32),
+
+              // ---------- S0015 · StatelessWidget ----------
+              const Row(
+                mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                children: [
+                  StatCard(number: '128', label: 'Publicaciones'),
+                  StatCard(number: '2.4k', label: 'Seguidores'),
+                  StatCard(number: '310', label: 'Seguidos'),
                 ],
               ),
               const SizedBox(height: 32),
