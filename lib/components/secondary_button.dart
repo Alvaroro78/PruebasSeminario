@@ -10,7 +10,7 @@ class SecondaryButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return OutlinedButton(
-      onPressed: () => print('chao'),
+      onPressed: () {},
       style: OutlinedButton.styleFrom(
         foregroundColor: Colors.blue,
         side: BorderSide(color: Colors.blue),
