@@ -15,7 +15,7 @@ class SecondaryButton extends StatelessWidget {
         side: BorderSide(color: Colors.blue),
       ),
       child: Row(
-        crossAxisAlignment: CrossAxisAlignment.center,
+        mainAxisAlignment: MainAxisAlignment.center,
         children: [Icon(icon), SizedBox(width: 8), Text(label)],
       ),
     );

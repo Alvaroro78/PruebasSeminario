@@ -19,8 +19,10 @@ class ChatItem extends StatelessWidget {
     return Row(
       children: [
         CircleAvatar(radius: 28, backgroundImage: NetworkImage(imageUrl)),
+        SizedBox(width: 12),
         Expanded(
           child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(name),
               SizedBox(height: 2),
@@ -29,7 +31,11 @@ class ChatItem extends StatelessWidget {
           ),
         ),
         Column(
-          children: [Text(time), SizedBox(height: 2), Icon(Icons.done_all)],
+          children: [
+            Text(time),
+            SizedBox(height: 2),
+            Icon(Icons.done_all, color: Colors.indigo, size: 18),
+          ],
         ),
       ],
     );

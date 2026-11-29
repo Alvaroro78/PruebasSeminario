@@ -13,7 +13,7 @@ class StatCard extends StatelessWidget {
       padding: EdgeInsets.symmetric(horizontal: 16, vertical: 12),
       decoration: BoxDecoration(
         color: Colors.indigo.shade50,
-        border: Border.all(color: Colors.indigo.shade50, width: 2),
+        border: Border.all(color: Colors.indigo.shade200, width: 2),
         borderRadius: BorderRadius.circular(12),
       ),
       child: Column(

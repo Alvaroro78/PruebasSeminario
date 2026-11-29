@@ -26,32 +26,30 @@ class ProfileInfo extends StatelessWidget {
       mainAxisAlignment: MainAxisAlignment.center,
       mainAxisSize: MainAxisSize.min,
       children: [
-        //No se como poner el borde gris
-        CircleAvatar(radius: 50, backgroundImage: NetworkImage(imageUrl)),
-        SizedBox(height: 8),
-        //No se ponerlo con el style que está en el lab, lo puse con el style del ejemplo en homescren
-        Text(
-          name,
-          style: TextStyle(
-            fontSize: 32,
-            fontWeight: FontWeight.bold,
-            color: Colors.indigo,
+        CircleAvatar(
+          radius: 54,
+          backgroundColor: Colors.grey.shade200,
+          child: CircleAvatar(
+            radius: 50,
+            backgroundImage: NetworkImage(imageUrl),
           ),
         ),
-        SizedBox(height: 4),
-        Text('$username * $role'), //como carajo se hace un punto
+        SizedBox(height: 16),
+        Text(name, style: TextStyle(fontSize: 28, fontWeight: FontWeight.bold)),
         SizedBox(height: 8),
+        Text('$username • $role', style: TextStyle(color: Colors.grey)),
+        SizedBox(height: 16),
         Text(bio, textAlign: TextAlign.center),
-        SizedBox(height: 8),
+        SizedBox(height: 16),
         Row(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             Icon(Icons.mail_outline),
-            SizedBox(width: 2),
-            Text(email),
             SizedBox(width: 4),
+            Text(email),
+            SizedBox(width: 8),
             Icon(Icons.location_on_outlined),
-            SizedBox(width: 2),
+            SizedBox(width: 4),
             Text(location),
           ],
         ),
