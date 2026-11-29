@@ -1,4 +1,10 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:miapp1/components/chat_item.dart';
+import 'package:miapp1/components/contact_card.dart';
+import 'package:miapp1/components/primary_button.dart';
+import 'package:miapp1/components/profile_info.dart';
+import 'package:miapp1/components/secondary_button.dart';
+import 'package:miapp1/components/stats_row.dart';
 import 'package:miapp1/components/stat_card.dart';
 
 /// First screen of the app.
@@ -191,6 +197,56 @@ class HomeScreen extends StatelessWidget {
                 ],
               ),
               const SizedBox(height: 32),
+
+              // Primary Button
+              const PrimaryButton(label: 'Iniciar sesion', icon: Icons.login),
+              const SizedBox(height: 4),
+              const PrimaryButton(label: 'mister es marica', icon: Icons.flag),
+              const SizedBox(height: 32),
+
+              //Secondary Button
+              const SecondaryButton(
+                label: 'Crear cuenta',
+                icon: Icons.person_add,
+              ),
+              const SizedBox(height: 4),
+              const SecondaryButton(
+                label: 'mister es marica',
+                icon: Icons.flag,
+              ),
+              const SizedBox(height: 32),
+
+              //Stats Row
+              const StatsRow(posts: '0', followers: '0', following: '0'),
+              const SizedBox(height: 32),
+
+              //Chat Item
+              const ChatItem(
+                imageUrl: 'https://picsum.photos/400',
+                name: 'Mister',
+                time: '3:30',
+                message: 'Te voy a violar',
+              ),
+              const SizedBox(height: 32),
+
+              //Profile Info
+              const ProfileInfo(
+                imageUrl: 'https://picsum.photos/400',
+                name: 'Mister',
+                username: 'El violador',
+                role: 'Violador',
+                bio: 'Te violo',
+                email: 'violador@violador.com',
+                location: 'tu cama',
+              ),
+              const SizedBox(height: 32),
+
+              //Contact Card
+              const ContactCard(
+                imageUrl: 'https://picsum.photos/400',
+                name: 'Mister',
+                username: 'El violador',
+              ),
             ],
           ),
         ),
