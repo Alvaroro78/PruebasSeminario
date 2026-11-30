@@ -7,7 +7,7 @@ class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
 
   // Sample data representing recent publications.
-  static const List<Map<String, String>> _posts = [
+  static const List<Map<String, String>> posts = [
     {
       'user': 'Ana Torres',
       'text': '¡Emocionada por el nuevo proyecto de IA!',
@@ -35,10 +35,10 @@ class HomeScreen extends StatelessWidget {
       body: SafeArea(
         child: ListView.separated(
           padding: const EdgeInsets.all(16),
-          itemCount: _posts.length,
+          itemCount: posts.length,
           separatorBuilder: (_, __) => const SizedBox(height: 12),
           itemBuilder: (context, index) {
-            final post = _posts[index];
+            final post = posts[index];
             return PostItem(
               userName: post['user']!,
               text: post['text']!,

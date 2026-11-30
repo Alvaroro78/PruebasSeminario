@@ -26,3 +26,8 @@
 - receptor_id (FK a usuarios)
 - texto
 - hora
+
+## Relaciones
+- Un usuario tiene muchas publicaciones.
+- Un usuario tiene muchos seguidores.
+- Un usuario tiene muchos mensajes.
