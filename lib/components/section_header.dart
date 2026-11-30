@@ -22,9 +22,7 @@ class SectionHeader extends StatelessWidget {
           ),
         ),
         TextButton(
-          onPressed: () {
-            print(actionLabel);
-          },
+          onPressed: () {},
           child: Text(actionLabel),
         ),
       ],

@@ -17,9 +17,7 @@ class ProfileScreen extends StatelessWidget {
         centerTitle: true,
         actions: [
           IconButton(
-            onPressed: () {
-              print('Más');
-            },
+            onPressed: () {},
             icon: const Icon(Icons.more_vert),
           ),
         ],

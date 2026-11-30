@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:miapp1/screens/home_screen.dart';
+import 'package:miapp1/screens/messages_screen.dart';
 import 'package:miapp1/screens/profile_screen.dart';
 
 void main() {
@@ -17,10 +18,11 @@ class App extends StatelessWidget {
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      initialRoute: '/home',
+      initialRoute: '/messages',
       routes: {
         '/home': (context) => const HomeScreen(),
         '/profile': (context) => const ProfileScreen(),
+        '/messages': (context) => const MessagesScreen(),
       },
     );
   }
